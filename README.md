@@ -18,3 +18,4 @@ PIN на папки и приложения (закрытое не находи�
 - В манифесте нет INTERNET: лаунчер ничего не отправляет.
 # DOME-Launcher
 # DOME-Launcher
+# DOMELauncher
